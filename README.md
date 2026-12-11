@@ -4,6 +4,12 @@
 
 手机上的应用名称为「灵枢 · AI」，工程目录是 `lingshu_app`。
 
+## 演示
+
+点击图片播放演示，约 4 分 30 秒。
+
+[![点击播放灵枢演示视频](docs/figures/demo-poster.jpg)](docs/linshu-demo.mp4)
+
 ## 项目说明
 
 ### 背景
