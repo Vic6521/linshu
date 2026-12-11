@@ -1,24 +1,16 @@
 # lingshu_app
 
-灵枢中医健康应用。
+灵枢中医健康应用。项目介绍、运行环境和演示方式见仓库根目录 [README.md](../README.md)。
 
 ## 运行
 
-1. 安装 Flutter 3.35 或更高版本
-2. 将 `.env.example` 复制为 `.env`，填入 DashScope API Key
-3. 在本目录执行 `flutter pub get`，然后 `flutter run`
+在本目录执行：
 
-舌诊、面诊和文本咨询会读取 `.env` 里的模型配置。八段锦识别、音乐和视频使用项目内资源。
+```bat
+copy .env.example .env
+flutter pub get
+flutter devices
+flutter run
+```
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+把 `.env` 中的 `DASHSCOPE_API_KEY` 换成有效的阿里云百炼密钥后，舌诊、面诊和文本问诊才会返回模型结果。密钥留空时，应用可以打开，音乐和八段锦仍可使用。`.env` 不会被提交到 Git。改完 `.env` 后需要重新执行 `flutter run`。
